@@ -7,6 +7,13 @@ GitHub.com
 Development of the GitHub.com platform began on October 19, 2007.The site was launched in April 2008 by Tom Preston-Werner, Chris Wanstrath, P. J. Hyett and Scott Chacon after it had been made available for a few months prior as a beta release.
 
 ***
-## starting off with creating a basic git-hub account.
+## Starting off with creating a basic git-hub account.
 > recommend- using college email id for better and free access for few applications as a student.
 ***
+
+### Steps to install and setup a github account.
+
+
+
+
+
