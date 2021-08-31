@@ -26,9 +26,14 @@ Development of the GitHub.com platform began on October 19, 2007.The site was la
 
 6. in git hub you have options to create a **readme file** and a** wiki page** for better understanding to the user or observer.
 
+![readme](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/images/web/readme_github.PNG?raw=true)
+![wiki_page](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/images/web/wiki_page.PNG?raw=true)
+
 7. their is a way to compare or edit a certain code and later merge it back with the main code. This operation is called a **pull request**.
 
 8. another optional feature - **ISSUE**. By which we can communicated about the things to be done or errors and corrections needed in a given code.
+
+![issue](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/images/web/issue_github.PNG?raw=true)
 
 9. fork is an optionality to just access any public repository code, we can use it or modify it to our will. The main code doesn't get affected by this.
 
