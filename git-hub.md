@@ -53,6 +53,4 @@ Development of the GitHub.com platform began on October 19, 2007.The site was la
 
 9. fork is an optionality to just access any public repository code, we can use it or modify it to our will. The main code doesn't get affected by this.
 
-
-
-
+![fork](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/images/web/fork.PNG?raw=true)
