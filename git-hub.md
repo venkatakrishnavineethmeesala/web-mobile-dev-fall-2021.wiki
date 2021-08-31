@@ -14,6 +14,24 @@ Development of the GitHub.com platform began on October 19, 2007.The site was la
 ### Steps to install and setup a github account.
 
 
+1. setup a **github** account.
+
+2. create a repository. (With a readme file recommended)
+
+3. clone the git hub repository to a **local storage** unit.
+
+4. create folders needed for the repository.
+
+5. push the changes and additional files added to the main web repository.
+
+6. in git hub you have options to create a **readme file** and a** wiki page** for better understanding to the user or observer.
+
+7. their is a way to compare or edit a certain code and later merge it back with the main code. This operation is called a **pull request**.
+
+8. another optional feature - **ISSUE**. By which we can communicated about the things to be done or errors and corrections needed in a given code.
+
+9. fork is an optionality to just access any public repository code, we can use it or modify it to our will. The main code doesn't get affected by this.
+
 
 
 
