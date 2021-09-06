@@ -4,5 +4,5 @@
 * [GIT-HUB](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/wiki/git-hub)
 * [WEBSTORM](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/wiki/WEBSTORM)
 
-** WEB PAGE , GOOGLE TASK AND GRID (ICP-2)**
+**WEB PAGE , GOOGLE TASK AND GRID (ICP-2)**
 * [ICP-2](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/wiki/ICP-2)
