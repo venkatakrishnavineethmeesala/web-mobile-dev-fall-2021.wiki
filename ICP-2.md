@@ -41,7 +41,7 @@ this code for it as follows:
 
 
 **the end result is this:**
-https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp2/images/google%20result.PNG?raw=true
+![](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp2/images/google%20result.PNG?raw=true)
 
 
 
@@ -54,6 +54,6 @@ https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/ma
 ![html grid](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp2/images/gridhtml.PNG?raw=true)
 ![grid css](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp2/images/grid%20css.PNG?raw=true)
 
-**the end code is:**
+**the end output is:**
 ![](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp2/images/grid%20result.PNG?raw=true)
 
