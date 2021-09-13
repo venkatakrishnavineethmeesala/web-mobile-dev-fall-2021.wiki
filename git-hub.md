@@ -15,8 +15,7 @@ Development of the GitHub.com platform began on October 19, 2007.The site was la
 
 
 1. setup a **github** account.
-
-[new1](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp1/images/web/github_new%20account_2.PNG?raw=true)
+![new1](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp1/images/web/github_new%20account_2.PNG?raw=true)
 ![new2](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp1/images/web/github_newaccount_1.PNG?raw=true)
 
 2. create a repository. (With a readme file recommended)
