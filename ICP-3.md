@@ -81,9 +81,17 @@ there are three different level programming, I have applied over this project or
 > the controls block is a combination of three buttons. rock , paper and scissors. (with hand-sign pics).
 
 
+### 2.CSS LAYER.
+ 
+used basic css around the page to make it view better and setting items in a right positions.
+**css of the page**
+
+![css_rps](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp3/IMAGES/rps%20images/rps@css.PNG?raw=true)
 
 
+### output after html and css.
 
+![Output@image](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp3/IMAGES/rps%20images/output@html,css.PNG?raw=true)
 
 
 
