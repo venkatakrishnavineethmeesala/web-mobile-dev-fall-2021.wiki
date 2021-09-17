@@ -73,8 +73,12 @@ there are three different level programming, I have applied over this project or
 
 ### 1.HTML LAYER.
 
+![html@rps](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp3/IMAGES/rps%20images/rps_html.PNG?raw=true)
 
-
+> This html page has a connection of CSS and java script using link and script tags respectively. 
+> I have created 3 div block elements. for display, result or the start msg and control buttons respectively.
+> the display block or div has user score and computer score showing.
+> the controls block is a combination of three buttons. rock , paper and scissors. (with hand-sign pics).
 
 
 
