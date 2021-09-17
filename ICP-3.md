@@ -94,7 +94,9 @@ used basic css around the page to make it view better and setting items in a rig
 ![Output@image](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp3/IMAGES/rps%20images/output@html,css.PNG?raw=true)
 
 
+### 3. java script layer.
 
+![js1](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp3/IMAGES/rps%20images/javascrtip1@rps.PNG?raw=true)
 
 
 
