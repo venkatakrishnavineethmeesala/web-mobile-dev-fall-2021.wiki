@@ -23,10 +23,55 @@ After a few months of development by a small group, many developers at Twitter b
 
 I would personally prefer the second step. But it has the limitation the page or device being connected to internet for the bootstrap to work.
 
+# JAVA SCRIPT
 
 
+JavaScript, often abbreviated as JS, is a programming language that conforms to the ECMAScript specification.[10] JavaScript is high-level, often just-in-time compiled, and multi-paradigm. It has curly-bracket syntax, dynamic typing, prototype-based object-orientation, and first-class functions.
+
+Alongside HTML and CSS, JavaScript is one of the core technologies of the World Wide Web.[11] Over 97% of websites use it client-side for web page behavior, often incorporating third-party libraries.[13] Most web browsers have a dedicated JavaScript engine to execute the code on the user's device.
+
+As a multi-paradigm language, JavaScript supports event-driven, functional, and imperative programming styles. It has application programming interfaces (APIs) for working with text, dates, regular expressions, standard data structures, and the Document Object Model (DOM).
+
+The ECMAScript standard does not include any input/output (I/O), such as networking, storage, or graphics facilities. In practice, the web browser or other runtime system provides JavaScript APIs for I/O.
+
+JavaScript engines were originally used only in web browsers, but they are now core components of other software systems, most notably servers and a variety of applications.
+
+## BASICS OF JAVA SCRIPT.
+
+as said, java script is just mainly used in creating the web-designs and web-pages. it helps in making the web-pages more reactive. 
+
+* java script has a variable function in which we can store a certain value for later usage.
+i* java script has an ability to create a storage system like list or a dict. In which a series of information can be stored and later recollected.
+* java script has notations are simple and basic as a c-programming language.
+* it has the gives the accessibility to create functions and calling them for doing certain tasks(repetitive tasks).
+
+the simple use-age these elements can be seen in my code of rock-paper-scissors task.
+
+## task 1 - rock-paper-scissors game.
+
+rock-paper-scissors is a classic game of having two players playing it.
+
+**rules of the game**
+1. there are two elements in the game 
+> * rock
+> * paper
+> * scissors
+
+2. each elements has a upper hand over one element and loses for the other elements. 
+> rock wins over scissors, but loses for paper.
+> scissors wins over paper, but loses for rock.
+> paper wins over rock, but loses for scissors.
+
+ 
+based on this rules and law, I was able to create a game in which one player was the user who plays the game and other is computer.
+
+there are three different level programming, I have applied over this project or task.
+1. html layer. 
+2. css layer.
+3. java script layer.
 
 
+### 1.HTML LAYER.
 
 
 
