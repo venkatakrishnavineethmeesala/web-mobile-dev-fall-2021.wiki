@@ -98,7 +98,9 @@ used basic css around the page to make it view better and setting items in a rig
 
 ![js1](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp3/IMAGES/rps%20images/javascrtip1@rps.PNG?raw=true)
 
+![js2](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp3/IMAGES/rps%20images/js@rps2.PNG?raw=true)
 
+![js3](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp3/IMAGES/rps%20images/js@rps3.PNG?raw=true)
 
 
 
