@@ -109,8 +109,18 @@ used basic css around the page to make it view better and setting items in a rig
 
 
 
+## task-2, web page using bootstrap.
+
+created a wed-page using web-page using boot-strap.
 
 
+![1](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp3/IMAGES/rps%20images/Task2@1.PNG?raw=true)
 
+![2](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp3/IMAGES/rps%20images/Task%202@2.PNG?raw=true)
 
+![3](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp3/IMAGES/rps%20images/Task2@%203.PNG?raw=true)
+
+### this the output of task 2.
+
+![output](https://github.com/venkatakrishnavineethmeesala/web-mobile-dev-fall-2021/blob/main/web%20develop/icp3/IMAGES/rps%20images/Task2@output.PNG?raw=true)
 
